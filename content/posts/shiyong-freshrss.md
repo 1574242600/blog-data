@@ -1,10 +1,11 @@
 ---
-title: '使用 FreshRSS 实现友人最近文章 API'
+title: 使用 FreshRSS 实现友人最近文章 API
+description: 之前，在 LowEndTalk 看到 2 欧一年循环带邮箱的虚拟主机，觉得应该会有用，趁着优惠下单。结果就在上面挂了贴吧云签到就吃灰了。 因为不甘心让这 2 欧元被浪费，打算用 PHP 实现 [Moments][Moments] 部分功能。
+pubDatetime: 2024-03-31 00:00:00
 author: Nworm
+tags:
+  - FreshRSS
 slug: shiyong-freshrss
-date: 2024-03-31 00:00:00
-tags: 
-    - FreshRSS
 ---
 之前，在 LowEndTalk 看到 2 欧一年循环带邮箱的虚拟主机，觉得应该会有用，趁着优惠下单。结果就在上面挂了贴吧云签到就吃灰了。  
 因为不甘心让这 2 欧元被浪费，打算用 PHP 实现 [Moments][Moments] 部分功能。

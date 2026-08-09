@@ -1,10 +1,11 @@
 ---
-title: '[php] 实现b站登录'
+title: "[php] 实现b站登录"
+description: https://blog.kaaass.net/archives/947 在网上无聊瞎逛时，找到了这位大佬的文章 里面给出了ak，sk ，万分感激
+pubDatetime: 2019-12-25 20:00:00
 author: Nworm
+tags:
+  - php
 slug: php-shixianbzhan
-date: 2019-12-25 20:00:00
-tags: 
-    - php
 ---
 
 > [https://blog.kaaass.net/archives/947](https://blog.kaaass.net/archives/947)

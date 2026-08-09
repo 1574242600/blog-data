@@ -1,12 +1,13 @@
 ---
 title: 在 Astro 优化 md 文件里的远程图片
-slug: astro-youhuatupian
+description: 相比于 Gatsby，Astro 原生支持优化图片，并且提供了 [ Image Service API ][image service api] 可以很方便地自定义， 需要优化时在 .astro 文件里可以使用内置的 组件，支持优化本地图片和远程图片。 但目前对于 .md 则只优化本地图片（看[源码][md sourc
+pubDatetime: 2024-03-27 00:00:00
+modDatetime: 2025-04-30 00:00:00
 author: Nworm
-date: 2024-03-27 00:00:00
-update: 2025-04-30 00:00:00
 tags:
   - Astro
 draft: false
+slug: astro-youhuatupian
 ---
 Astro 现在已经支持优化 md 文件里的远程图片（[\#13254](https://github.com/withastro/astro/pull/13254)）
 

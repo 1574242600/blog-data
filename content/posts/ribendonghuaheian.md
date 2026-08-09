@@ -1,10 +1,11 @@
 ---
 title: 日本动画黑暗的一天
+description: 今天早上，京都动画的第一工作室被人恶意纵火，大量原稿被烧毁，人员伤亡惨重
+pubDatetime: 2019-07-18 17:17:00
 author: Nworm
-date: 2019-07-18 17:17:00
+tags:
+  - 事件
 slug: ribendonghuaheian
-tags: 
-    - 事件 
 ---
 
 

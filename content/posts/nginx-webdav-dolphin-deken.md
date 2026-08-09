@@ -1,13 +1,14 @@
 ---
-title: 'Nginx webdav 在 Dolphin 上的一些坑'
+title: Nginx webdav 在 Dolphin 上的一些坑
+description: "ps: 要不是webdav可以用cdn，我会用它？"
+pubDatetime: 2021-5-22 23:50:00
 author: Nworm
+tags:
+  - Webdav
+  - Nginx
+  - Dolphin
+  - 踩坑
 slug: nginx-webdav-dolphin-deken
-date: 2021-5-22 23:50:00
-tags: 
-    - Webdav
-    - Nginx
-    - Dolphin
-    - 踩坑
 ---
 
 ps: 要不是webdav可以用cdn，我会用它？

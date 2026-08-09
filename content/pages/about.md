@@ -1,8 +1,5 @@
 ---
-title: '关于'
-author: Nworm
-slug: about
-date: 1970-01-01 00:00:00
+title: 关于
 ---
 
 todo...

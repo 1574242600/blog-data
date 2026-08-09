@@ -1,11 +1,12 @@
 ---
-title: 'Koa 框架 206 Partial Content'
+title: Koa 框架 206 Partial Content
+description: c，为什么koa它不直接支持206
+pubDatetime: 2020-04-10 12:40:00
 author: Nworm
+tags:
+  - NodeJs
+  - Koa
 slug: nodejs-http206
-date: 2020-04-10 12:40:00
-tags: 
-    - NodeJs
-    - Koa
 ---
 
 c，为什么koa它不直接支持206  

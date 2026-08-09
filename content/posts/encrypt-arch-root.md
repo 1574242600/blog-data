@@ -1,13 +1,14 @@
 ---
-title: '使用 dm-crypt 加密 archLinux 根分区'
+title: 使用 dm-crypt 加密 archLinux 根分区
+description: 警告：在正式操作之前，请务必备份根分区
+pubDatetime: 2022-12-04 12:50:00
 author: Nworm
-date: 2022-12-04 12:50:00
+tags:
+  - dm-crypt
+  - linux
+  - encrypt
+  - archlinux
 slug: encrypt-arch-root
-tags: 
-    - dm-crypt
-    - linux
-    - encrypt
-    - archlinux
 ---
 
 **警告：在正式操作之前，请务必备份根分区**  

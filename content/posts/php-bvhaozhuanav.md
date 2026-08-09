@@ -1,10 +1,11 @@
 ---
-title: '[php] av号 bv号 互转'
+title: "[php] av号 bv号 互转"
+description: 参考(caoxi)自 mcfx的回答 https://www.zhihu.com/question/381784377/answer/1099438784
+pubDatetime: 2020-03-24 08:50:00
 author: Nworm
+tags:
+  - php
 slug: php-bvhaozhuanav
-date: 2020-03-24 08:50:00
-tags: 
-    - php
 ---
 > 参考(caoxi)自 mcfx的回答  
 https://www.zhihu.com/question/381784377/answer/1099438784  

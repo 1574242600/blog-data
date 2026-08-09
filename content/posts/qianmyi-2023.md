@@ -1,11 +1,12 @@
 ---
-title: '准备迁移到 Astro (完成)'
+title: 准备迁移到 Astro (完成)
+description: 又重写了一遍博客主题，写着写着发现了 Astro，觉得应该比 Gatsby 更好用。 于是，决定把这个半成品主题迁移到 Astro。
+pubDatetime: 2023-11-19 22:00:00
+modDatetime: 2024-02-12 00:00:00
 author: Nworm
+tags:
+  - 记录
 slug: qianmyi-2023
-date: 2023-11-19 22:00:00
-update: 2024-02-12 00:00:00
-tags: 
-    - 记录
 ---
 
 又重写了一遍博客主题，写着写着发现了 Astro，觉得应该比 Gatsby 更好用。  

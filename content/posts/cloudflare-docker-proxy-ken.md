@@ -1,13 +1,14 @@
 ---
 title: Cloudflare-docker-proxy 无法匿名拉取官方镜像
+description: 最近，由于某些 \[数据删除\] 的原因，Docker 官方的 registry 被 GFW 封锁，导致在默认配置国内无法拉取镜像。而且国内各大镜像站也相继下线。于是打算自建镜像，然后找到了 [cloudflare docker proxy][cloudflare docker proxy] ，然后踩坑。
+pubDatetime: 2024-06-13T00:00:00
+modDatetime: 2024-06-14T00:00:00
 author: Nworm
-date: 2024-06-13T00:00:00
-update: 2024-06-14T00:00:00
-slug: cloudflare-docker-proxy-ken
 tags:
   - Docker
   - Worker
   - Cloudflare
+slug: cloudflare-docker-proxy-ken
 ---
 最近，由于某些 \[数据删除\] 的原因，Docker 官方的 registry 被 GFW 封锁，导致在默认配置国内无法拉取镜像。而且国内各大镜像站也相继下线。于是打算自建镜像，然后找到了 **[cloudflare-docker-proxy][cloudflare-docker-proxy]**，然后踩坑。
 
