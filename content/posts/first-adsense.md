@@ -1,11 +1,12 @@
 ---
 title: 纪念第一次 Adsense 收款
-slug: first-adsense
+description: 面对无数次因无效流量疑虑广告放送受限后，终于达到了起付线。
+pubDatetime: 2025-02-28 00:00:00
 author: Nworm
-date: 2025-02-28 00:00:00
 tags:
   - 记录
 draft: false
+slug: first-adsense
 ---
 
 面对无数次因无效流量疑虑广告放送受限后，终于达到了起付线。
