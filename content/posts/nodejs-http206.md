@@ -98,4 +98,4 @@ const http206 = async (ctx,path) => {
 };
 ```
 
-![](https://nworm.icu/pan/图片/http206.png)
+> 注:此处的 HTTP 206 测试截图已丢失。

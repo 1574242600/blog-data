@@ -21,7 +21,7 @@ slug: onevpsboom
 
 因为ssh卡得登不上去,所以没测回程
 
-![](https://nworm.icu/pan/%E5%9B%BE%E7%89%87/ping194.156.230.211.png)
+> 注:此处的 ping 结果截图已丢失,测试结果显示延迟平均约 250ms,丢包 62%。
 
 嗯,延迟平均250，丢包62%，没毛病。。。。。  
 没你个大头鬼啊，这是日本vps,ijj线路啊,延迟也太高了吧。  
@@ -29,25 +29,26 @@ slug: onevpsboom
 
 ![我什么场面没见过？，这场面我真没见过.jpg]\()
 
-![](https://nworm.icu/pan/%E5%9B%BE%E7%89%87/route194.156.230.211.png)
+> 注:此处的 traceroute 截图已丢失,测试结果显示相较于以前多了 bit-isle 这一个路由。
+
 相较于以前多了bit-isle这一个路由,然后延迟和丢包就。。。。boom  
 
 重启服务器,依然一样,然后在网上也没看到什么消息  
 起先以为只有我这样, 直到找了个在线ping  
 
-![](https://nworm.icu/pan/%E5%9B%BE%E7%89%87/ping194.156.230.211-2.png)
+> 注:此处的在线 ping 截图已丢失,测试结果显示延迟和丢包情况依旧。
 
 很明显,线路炸了
 
 ### 提交工单
 把ping和traceroute提交给了技术支持
 
-![](https://nworm.icu/pan/图片/onevps-support-1.png)
+> 注:此处与技术支持沟通的工单截图已丢失,内容为提交 ping 和 traceroute 测试结果。
 
 照做, 结果和上面基本差不多,都是高延迟高丢包  
 你也可以试一试  
 
-![](https://nworm.icu/pan/%E5%9B%BE%E7%89%87/onevps-support-2.png)
+> 注:此处的技术支持回复截图已丢失,他们表示无法解决该线路问题。
 
 额,看来他们也无法解决。。。  
 换了ip也一样
