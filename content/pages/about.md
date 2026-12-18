@@ -5,9 +5,9 @@ title: 关于
 todo...
 ## 联系方式
 
-- tg: [nworm1574](https://t.me/nworm1574)
-- mail: admin#nworm.icu
-- pgp: 3FF22E0DA5AA90AD
+- TG: [nworm1574](https://t.me/nworm1574)
+- Email: admin#nworm.icu
+- PGP: CEF927D026232E8B
 
 ## 关于友链
 如果需要互加友链，请留言，或者前往 [blog-data](https://github.com/1574242600/blog-data) 提交 PR 修改 `data/links.json`。
